@@ -7,8 +7,8 @@ authors:
     orcid: "https://orcid.org/0009-0003-7760-0522"
     affiliation: "Anil Neerukonda Institute of Technology and Sciences (ANITS), Visakhapatnam, India"
 license: MIT
-version: "0.1.0"
-# doi: 10.5281/zenodo.XXXXXXX   <- add after the Zenodo archive exists
+version: "1.0.0"
+doi: 10.5281/zenodo.25674010
 repository-code: "https://github.com/subrahmanyamtanala-rgb/pgrnet"
 keywords: [underwater image enhancement, physics-guided deep learning, image formation model]
 preferred-citation:

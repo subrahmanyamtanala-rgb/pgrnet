@@ -2,8 +2,7 @@
 
 Code for the paper *"Physics-gated residual learning for underwater image enhancement with testable model-validity maps"* (S. Tanala, submitted to an Elsevier journal). Repository: https://github.com/subrahmanyamtanala-rgb/pgrnet.
 
-<!-- After the first GitHub release is archived by Zenodo, add the DOI badge here:
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25674010.svg)](https://doi.org/10.5281/zenodo.25674010)
 
 PGR-Net splits enhancement into two parts:
 
