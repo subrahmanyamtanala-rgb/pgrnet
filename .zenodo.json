@@ -1,0 +1,10 @@
+{
+  "title": "PGR-Net: physics-gated residual learning for underwater image enhancement (code)",
+  "upload_type": "software",
+  "creators": [
+    {"name": "Tanala, Subrahmanyam", "affiliation": "Anil Neerukonda Institute of Technology and Sciences (ANITS)", "orcid": "0009-0003-7760-0522"}
+  ],
+  "license": "MIT",
+  "keywords": ["underwater image enhancement", "physics-guided deep learning", "image formation model", "PyTorch"],
+  "description": "Code, splits and evaluation scripts for the paper 'Physics-gated residual learning for underwater image enhancement with testable model-validity maps'."
+}

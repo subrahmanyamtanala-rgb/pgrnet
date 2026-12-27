@@ -1,0 +1,20 @@
+{
+  "Water-Net": {
+    "status": "ok",
+    "source": "torch.hub tnwei/waternet (released weights; may have seen T90)",
+    "n": 90
+  },
+  "FUnIE-GAN": {
+    "status": "ok",
+    "source": "github xahidbuffon/FUnIE-GAN (funie_generator.pth, released weights)",
+    "n": 90
+  },
+  "U-shape-Transformer": {
+    "status": "ok",
+    "source": "LintaoPeng official repo + generator_795.pth (Kaggle mirror)",
+    "n": 90
+  },
+  "UWEnhancement_probe": {
+    "weights": []
+  }
+}

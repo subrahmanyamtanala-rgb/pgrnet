@@ -1,0 +1,11 @@
+# install torch/torchvision first for your CUDA version (https://pytorch.org)
+numpy>=1.24
+opencv-python-headless>=4.8
+scikit-image>=0.22
+scipy>=1.11
+scikit-learn>=1.3
+pandas>=2.0
+pyyaml>=6.0
+thop>=0.1.1.post2209072238
+matplotlib>=3.8
+pytest>=7.0

@@ -1,0 +1,69 @@
+{
+ "device": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "rows": [
+  {
+   "mode": "full",
+   "size": 256,
+   "params_M": 7.938676,
+   "GMACs": 15.615527168,
+   "latency_ms_median": 16.92529700085288
+  },
+  {
+   "mode": "full",
+   "size": 512,
+   "params_M": 7.938676,
+   "GMACs": 62.461708544,
+   "latency_ms_median": 67.21713099977933
+  },
+  {
+   "mode": "full",
+   "size": 1024,
+   "params_M": 7.938676,
+   "GMACs": 249.846434048,
+   "latency_ms_median": 275.06034699763404
+  },
+  {
+   "mode": "residual_only",
+   "size": 256,
+   "params_M": 7.938676,
+   "GMACs": 15.009316864,
+   "latency_ms_median": 17.24015500076348
+  },
+  {
+   "mode": "residual_only",
+   "size": 512,
+   "params_M": 7.938676,
+   "GMACs": 60.037267456,
+   "latency_ms_median": 68.12925400299719
+  },
+  {
+   "mode": "residual_only",
+   "size": 1024,
+   "params_M": 7.938676,
+   "GMACs": 240.149069824,
+   "latency_ms_median": 283.12129500409355
+  },
+  {
+   "mode": "physics_only",
+   "size": 256,
+   "params_M": 7.938676,
+   "GMACs": 15.615527168,
+   "latency_ms_median": 20.136525999987498
+  },
+  {
+   "mode": "physics_only",
+   "size": 512,
+   "params_M": 7.938676,
+   "GMACs": 62.461708544,
+   "latency_ms_median": 81.02468500146642
+  },
+  {
+   "mode": "physics_only",
+   "size": 1024,
+   "params_M": 7.938676,
+   "GMACs": 249.846434048,
+   "latency_ms_median": 303.5612890016637
+  }
+ ]
+}

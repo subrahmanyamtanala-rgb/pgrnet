@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "PGR-Net: physics-gated residual learning for underwater image enhancement (code)"
+authors:
+  - family-names: Tanala
+    given-names: Subrahmanyam
+    orcid: "https://orcid.org/0009-0003-7760-0522"
+    affiliation: "Anil Neerukonda Institute of Technology and Sciences (ANITS), Visakhapatnam, India"
+license: MIT
+version: "0.1.0"
+# doi: 10.5281/zenodo.XXXXXXX   <- add after the Zenodo archive exists
+repository-code: "https://github.com/subrahmanyamtanala-rgb/pgrnet"
+keywords: [underwater image enhancement, physics-guided deep learning, image formation model]
+preferred-citation:
+  type: article
+  title: "Physics-gated residual learning for underwater image enhancement with testable model-validity maps"
+  authors:
+    - family-names: Tanala
+      given-names: Subrahmanyam
+      orcid: "https://orcid.org/0009-0003-7760-0522"
+  status: submitted

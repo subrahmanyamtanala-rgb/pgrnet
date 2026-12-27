@@ -1,0 +1,683 @@
+{
+ "summary": {
+  "n_spot_images": 96,
+  "luminance": 0.7926984948146719,
+  "saturation": 0.1933615386649323,
+  "local_brightness_excess": 0.649149930768962,
+  "red_minus_blue": 0.6613941956578934
+ },
+ "per_image": [
+  {
+   "image": "syn_02702.png",
+   "luminance": 0.7804482470953691,
+   "saturation": 0.06932093458005747,
+   "local_brightness_excess": 0.6559410773580989,
+   "red_minus_blue": 0.6118406051079611
+  },
+  {
+   "image": "syn_02708.png",
+   "luminance": 0.8580803120403294,
+   "saturation": 0.3828593440683061,
+   "local_brightness_excess": 0.5807899913505238,
+   "red_minus_blue": 0.36378968194693934
+  },
+  {
+   "image": "syn_02709.png",
+   "luminance": 0.8651470868608154,
+   "saturation": 0.2707524701342196,
+   "local_brightness_excess": 0.5879844738974903,
+   "red_minus_blue": 0.5841712215879289
+  },
+  {
+   "image": "syn_02711.png",
+   "luminance": 0.7488931201052004,
+   "saturation": 0.06685471051732747,
+   "local_brightness_excess": 0.6344789630070864,
+   "red_minus_blue": 0.8189391835344532
+  },
+  {
+   "image": "syn_02715.png",
+   "luminance": 0.891638632633599,
+   "saturation": 0.06561232646974587,
+   "local_brightness_excess": 0.6843729644871622,
+   "red_minus_blue": 0.6461725648072304
+  },
+  {
+   "image": "syn_02717.png",
+   "luminance": 0.8158752717065154,
+   "saturation": 0.2064713169513036,
+   "local_brightness_excess": 0.6782590044412714,
+   "red_minus_blue": 0.4751783612776002
+  },
+  {
+   "image": "syn_02718.png",
+   "luminance": 0.635551592166101,
+   "saturation": 0.3446893311619508,
+   "local_brightness_excess": 0.6162052932426603,
+   "red_minus_blue": 0.5145920064636832
+  },
+  {
+   "image": "syn_02722.png",
+   "luminance": 0.9312676156576153,
+   "saturation": 0.4325900857722964,
+   "local_brightness_excess": 0.7331018710374454,
+   "red_minus_blue": 0.15334935469000666
+  },
+  {
+   "image": "syn_02726.png",
+   "luminance": 0.570164902425519,
+   "saturation": 0.21413957711268677,
+   "local_brightness_excess": 0.5155378788389092,
+   "red_minus_blue": 0.8013729406715097
+  },
+  {
+   "image": "syn_02732.png",
+   "luminance": 0.8950818203489441,
+   "saturation": 0.27091798235939774,
+   "local_brightness_excess": 0.6199906244756911,
+   "red_minus_blue": 0.44589324055767937
+  },
+  {
+   "image": "syn_02736.png",
+   "luminance": 0.6860411514868825,
+   "saturation": 0.18023490677771542,
+   "local_brightness_excess": 0.5650926581424393,
+   "red_minus_blue": 0.5494872508282287
+  },
+  {
+   "image": "syn_02738.png",
+   "luminance": 0.7659734577098105,
+   "saturation": 0.5475749457642449,
+   "local_brightness_excess": 0.7021653550191516,
+   "red_minus_blue": 0.3340790818279959
+  },
+  {
+   "image": "syn_02740.png",
+   "luminance": 0.8494231508989804,
+   "saturation": 0.3517251509870946,
+   "local_brightness_excess": 0.6816318895792879,
+   "red_minus_blue": 0.4962017229093452
+  },
+  {
+   "image": "syn_02753.png",
+   "luminance": 0.8805047737442094,
+   "saturation": 0.03127743811810113,
+   "local_brightness_excess": 0.7610475455326349,
+   "red_minus_blue": 0.8949610007790959
+  },
+  {
+   "image": "syn_02754.png",
+   "luminance": 0.6751408035593185,
+   "saturation": 0.030770400593070416,
+   "local_brightness_excess": 0.5704114910715358,
+   "red_minus_blue": 0.731856894450782
+  },
+  {
+   "image": "syn_02755.png",
+   "luminance": 0.7205759487387289,
+   "saturation": 0.35243209343007925,
+   "local_brightness_excess": 0.636047278287664,
+   "red_minus_blue": 0.9354492028017316
+  },
+  {
+   "image": "syn_02756.png",
+   "luminance": 0.7458493118369071,
+   "saturation": 0.1361639377772621,
+   "local_brightness_excess": 0.6156184195570207,
+   "red_minus_blue": 0.641900268279376
+  },
+  {
+   "image": "syn_02761.png",
+   "luminance": 0.8221120851139027,
+   "saturation": 0.12407893302191303,
+   "local_brightness_excess": 0.5735210776638164,
+   "red_minus_blue": 0.7133151817675842
+  },
+  {
+   "image": "syn_02762.png",
+   "luminance": 0.947436216790161,
+   "saturation": 0.1892517604426785,
+   "local_brightness_excess": 0.7287967508955397,
+   "red_minus_blue": 0.8207130764094996
+  },
+  {
+   "image": "syn_02767.png",
+   "luminance": 0.7049475348382437,
+   "saturation": 0.12167674065462807,
+   "local_brightness_excess": 0.5418385946010115,
+   "red_minus_blue": 0.7423126403362926
+  },
+  {
+   "image": "syn_02768.png",
+   "luminance": 0.628371256894826,
+   "saturation": 0.13355055953258793,
+   "local_brightness_excess": 0.6565809400124714,
+   "red_minus_blue": 0.7508319482445753
+  },
+  {
+   "image": "syn_02769.png",
+   "luminance": 0.8857442233463808,
+   "saturation": 0.12674903255108427,
+   "local_brightness_excess": 0.6081972800442473,
+   "red_minus_blue": 0.44888030774331794
+  },
+  {
+   "image": "syn_02770.png",
+   "luminance": 0.5416455435719801,
+   "saturation": 0.12102977750656824,
+   "local_brightness_excess": 0.4726889268317246,
+   "red_minus_blue": 0.9229964829994894
+  },
+  {
+   "image": "syn_02772.png",
+   "luminance": 0.9100010531190227,
+   "saturation": 0.06492611077797258,
+   "local_brightness_excess": 0.7069734387745857,
+   "red_minus_blue": 0.7964822278040342
+  },
+  {
+   "image": "syn_02774.png",
+   "luminance": 0.9400700501816583,
+   "saturation": 0.022532625687992722,
+   "local_brightness_excess": 0.6167761286704345,
+   "red_minus_blue": 0.8121937174438218
+  },
+  {
+   "image": "syn_02783.png",
+   "luminance": 0.8325341713943775,
+   "saturation": 0.03931303531006833,
+   "local_brightness_excess": 0.5699958929559211,
+   "red_minus_blue": 0.8783294757533657
+  },
+  {
+   "image": "syn_02785.png",
+   "luminance": 0.6312936647331264,
+   "saturation": 0.10115620122053297,
+   "local_brightness_excess": 0.5346998048456028,
+   "red_minus_blue": 0.7418215939851304
+  },
+  {
+   "image": "syn_02786.png",
+   "luminance": 0.9301091506739708,
+   "saturation": 0.03294385762285047,
+   "local_brightness_excess": 0.636475112148984,
+   "red_minus_blue": 0.7389315246728824
+  },
+  {
+   "image": "syn_02793.png",
+   "luminance": 0.9021209687627257,
+   "saturation": 0.4290750153112046,
+   "local_brightness_excess": 0.6531815673739325,
+   "red_minus_blue": 0.4324043740753362
+  },
+  {
+   "image": "syn_02795.png",
+   "luminance": 0.95121218225624,
+   "saturation": 0.08518273565621456,
+   "local_brightness_excess": 0.7075809682556445,
+   "red_minus_blue": 0.9475619747751851
+  },
+  {
+   "image": "syn_02799.png",
+   "luminance": 0.8710228164271436,
+   "saturation": 0.30778411661930755,
+   "local_brightness_excess": 0.7108803940745876,
+   "red_minus_blue": 0.38939746354858684
+  },
+  {
+   "image": "syn_02800.png",
+   "luminance": 0.6136158290064466,
+   "saturation": 0.2496261521212356,
+   "local_brightness_excess": 0.5908245449460889,
+   "red_minus_blue": 0.7645851571117976
+  },
+  {
+   "image": "syn_02807.png",
+   "luminance": 0.6992589650939708,
+   "saturation": 0.06218761137162131,
+   "local_brightness_excess": 0.5981355771417196,
+   "red_minus_blue": 0.5841675754707891
+  },
+  {
+   "image": "syn_02810.png",
+   "luminance": 0.9214732808531338,
+   "saturation": 0.18130068146060047,
+   "local_brightness_excess": 0.70208996534659,
+   "red_minus_blue": 0.35948812593592194
+  },
+  {
+   "image": "syn_02812.png",
+   "luminance": 0.8036220148432177,
+   "saturation": 0.18019612092129264,
+   "local_brightness_excess": 0.6585951670841145,
+   "red_minus_blue": 0.7483213195692395
+  },
+  {
+   "image": "syn_02817.png",
+   "luminance": 0.7771050189932878,
+   "saturation": 0.31976151002150444,
+   "local_brightness_excess": 0.5963284712394672,
+   "red_minus_blue": 0.5830727264780272
+  },
+  {
+   "image": "syn_02823.png",
+   "luminance": 0.8453159240794343,
+   "saturation": 0.28321762784721993,
+   "local_brightness_excess": 0.6490772688949642,
+   "red_minus_blue": 0.6047513004482269
+  },
+  {
+   "image": "syn_02824.png",
+   "luminance": 0.7431244403385573,
+   "saturation": 0.3798363300536466,
+   "local_brightness_excess": 0.6418117148285447,
+   "red_minus_blue": 0.5239693368440016
+  },
+  {
+   "image": "syn_02826.png",
+   "luminance": 0.8151295148361862,
+   "saturation": 0.08324250924417817,
+   "local_brightness_excess": 0.6614635214793656,
+   "red_minus_blue": 0.6033942262423228
+  },
+  {
+   "image": "syn_02827.png",
+   "luminance": 0.4099271241839551,
+   "saturation": 0.26740201747793135,
+   "local_brightness_excess": 0.5313176970736337,
+   "red_minus_blue": 0.7301310899903843
+  },
+  {
+   "image": "syn_02832.png",
+   "luminance": 0.8053116171157347,
+   "saturation": 0.10717000528762848,
+   "local_brightness_excess": 0.5801978151882563,
+   "red_minus_blue": 0.6422466998414337
+  },
+  {
+   "image": "syn_02836.png",
+   "luminance": 0.8274499998974494,
+   "saturation": 0.45524442027616674,
+   "local_brightness_excess": 0.6917014004801916,
+   "red_minus_blue": 0.44943431678230306
+  },
+  {
+   "image": "syn_02837.png",
+   "luminance": 0.7949713800541897,
+   "saturation": 0.19856352613876876,
+   "local_brightness_excess": 0.5755288279361213,
+   "red_minus_blue": 0.6555879483046481
+  },
+  {
+   "image": "syn_02845.png",
+   "luminance": 0.877419367437872,
+   "saturation": 0.22516568366261752,
+   "local_brightness_excess": 0.6318087124749419,
+   "red_minus_blue": 0.6201098087529809
+  },
+  {
+   "image": "syn_02849.png",
+   "luminance": 0.8188480838628969,
+   "saturation": 0.15838824981109423,
+   "local_brightness_excess": 0.5836282301004903,
+   "red_minus_blue": 0.5923155406826407
+  },
+  {
+   "image": "syn_02851.png",
+   "luminance": 0.8867600343769009,
+   "saturation": 0.19116573812594337,
+   "local_brightness_excess": 0.82576848083583,
+   "red_minus_blue": 0.762859929731467
+  },
+  {
+   "image": "syn_02852.png",
+   "luminance": 0.7194627292290046,
+   "saturation": 0.11730793123494165,
+   "local_brightness_excess": 0.5987401667874361,
+   "red_minus_blue": 0.8953684678549824
+  },
+  {
+   "image": "syn_02854.png",
+   "luminance": 0.8345340558864407,
+   "saturation": 0.382686930795178,
+   "local_brightness_excess": 0.6887067374661527,
+   "red_minus_blue": 0.3897942776668721
+  },
+  {
+   "image": "syn_02855.png",
+   "luminance": 0.7012607424383723,
+   "saturation": 0.17533697479673216,
+   "local_brightness_excess": 0.5455406514900976,
+   "red_minus_blue": 0.751872347042467
+  },
+  {
+   "image": "syn_02856.png",
+   "luminance": 0.8038158094302914,
+   "saturation": 0.1890153739671631,
+   "local_brightness_excess": 0.6362105999745886,
+   "red_minus_blue": 0.8099547833063216
+  },
+  {
+   "image": "syn_02858.png",
+   "luminance": 0.9330940793805844,
+   "saturation": 0.07263218930797873,
+   "local_brightness_excess": 0.7563945330158115,
+   "red_minus_blue": 0.7522601174714136
+  },
+  {
+   "image": "syn_02859.png",
+   "luminance": 0.5656755254935667,
+   "saturation": 0.5534213019713914,
+   "local_brightness_excess": 0.5723605789760624,
+   "red_minus_blue": 0.447446960912505
+  },
+  {
+   "image": "syn_02860.png",
+   "luminance": 0.8229681092613121,
+   "saturation": 0.19338958965416048,
+   "local_brightness_excess": 0.6801794205811406,
+   "red_minus_blue": 0.44820162926843676
+  },
+  {
+   "image": "syn_02862.png",
+   "luminance": 0.9381047726256615,
+   "saturation": 0.09448375725102802,
+   "local_brightness_excess": 0.6286439381590926,
+   "red_minus_blue": 0.8153919385499988
+  },
+  {
+   "image": "syn_02866.png",
+   "luminance": 0.6231778912611665,
+   "saturation": 0.21142788977640556,
+   "local_brightness_excess": 0.4954638976872369,
+   "red_minus_blue": 0.6681468015489073
+  },
+  {
+   "image": "syn_02867.png",
+   "luminance": 0.6345571360199775,
+   "saturation": 0.17355322496605635,
+   "local_brightness_excess": 0.5360061981651654,
+   "red_minus_blue": 0.7124750499101804
+  },
+  {
+   "image": "syn_02871.png",
+   "luminance": 0.5069931057048336,
+   "saturation": 0.06728298635675908,
+   "local_brightness_excess": 0.5573041614806273,
+   "red_minus_blue": 0.7959858699337443
+  },
+  {
+   "image": "syn_02873.png",
+   "luminance": 0.8028199106041585,
+   "saturation": 0.2760365674377824,
+   "local_brightness_excess": 0.6226850177074894,
+   "red_minus_blue": 0.493614178537335
+  },
+  {
+   "image": "syn_02874.png",
+   "luminance": 0.9551464762767641,
+   "saturation": 0.4330882359131897,
+   "local_brightness_excess": 0.7051216719183784,
+   "red_minus_blue": 0.2403017763107587
+  },
+  {
+   "image": "syn_02878.png",
+   "luminance": 0.9396901371667322,
+   "saturation": 0.10300630519447163,
+   "local_brightness_excess": 0.6344384540590332,
+   "red_minus_blue": 0.7746867086281471
+  },
+  {
+   "image": "syn_02879.png",
+   "luminance": 0.9611093202938675,
+   "saturation": 0.3377395293636014,
+   "local_brightness_excess": 0.6846390677629346,
+   "red_minus_blue": 0.5631932943923369
+  },
+  {
+   "image": "syn_02880.png",
+   "luminance": 0.7257175689981277,
+   "saturation": 0.062419444431313025,
+   "local_brightness_excess": 0.6017003533755543,
+   "red_minus_blue": 0.9485859030811641
+  },
+  {
+   "image": "syn_02881.png",
+   "luminance": 0.8370337106537028,
+   "saturation": 0.22190530791600652,
+   "local_brightness_excess": 0.6691239025004425,
+   "red_minus_blue": 0.5035213638671355
+  },
+  {
+   "image": "syn_02884.png",
+   "luminance": 0.7965058143448462,
+   "saturation": 0.3739302748121474,
+   "local_brightness_excess": 0.6072094848796459,
+   "red_minus_blue": 0.43835067438037384
+  },
+  {
+   "image": "syn_02885.png",
+   "luminance": 0.9240946295827919,
+   "saturation": 0.11531473198139244,
+   "local_brightness_excess": 0.644973405632992,
+   "red_minus_blue": 0.8864550362742312
+  },
+  {
+   "image": "syn_02886.png",
+   "luminance": 0.6558513902504881,
+   "saturation": 0.32225674866060317,
+   "local_brightness_excess": 0.5895480480828352,
+   "red_minus_blue": 0.6547788170050209
+  },
+  {
+   "image": "syn_02887.png",
+   "luminance": 0.814655502554007,
+   "saturation": 0.11731878872124442,
+   "local_brightness_excess": 0.7772091305239408,
+   "red_minus_blue": 0.7393541772209798
+  },
+  {
+   "image": "syn_02889.png",
+   "luminance": 0.8666061960411157,
+   "saturation": 0.15260721136942954,
+   "local_brightness_excess": 0.6275158829033777,
+   "red_minus_blue": 0.922160756062943
+  },
+  {
+   "image": "syn_02900.png",
+   "luminance": 0.9537894237156324,
+   "saturation": 0.08022149160142836,
+   "local_brightness_excess": 0.8309548265544209,
+   "red_minus_blue": 0.7439061465573363
+  },
+  {
+   "image": "syn_02905.png",
+   "luminance": 0.7371544471539635,
+   "saturation": 0.4388043639187962,
+   "local_brightness_excess": 0.7580157760319491,
+   "red_minus_blue": 0.3371919929433573
+  },
+  {
+   "image": "syn_02906.png",
+   "luminance": 0.8012772997640405,
+   "saturation": 0.27325572772452933,
+   "local_brightness_excess": 0.5784894044713444,
+   "red_minus_blue": 0.9273446989752636
+  },
+  {
+   "image": "syn_02907.png",
+   "luminance": 0.8097541850597243,
+   "saturation": 0.13251722988720005,
+   "local_brightness_excess": 0.6813370349615315,
+   "red_minus_blue": 0.7403446983811253
+  },
+  {
+   "image": "syn_02915.png",
+   "luminance": 0.6224519334324875,
+   "saturation": 0.040701722859040876,
+   "local_brightness_excess": 0.5513932163688682,
+   "red_minus_blue": 0.8240168526464207
+  },
+  {
+   "image": "syn_02916.png",
+   "luminance": 0.5208773250670774,
+   "saturation": 0.036082428594751935,
+   "local_brightness_excess": 0.6198903304820498,
+   "red_minus_blue": 0.9023380557681382
+  },
+  {
+   "image": "syn_02922.png",
+   "luminance": 0.8303463895446206,
+   "saturation": 0.030617046127022134,
+   "local_brightness_excess": 0.6592021529765018,
+   "red_minus_blue": 0.9080734973170748
+  },
+  {
+   "image": "syn_02923.png",
+   "luminance": 0.8853050754308601,
+   "saturation": 0.3908181608194675,
+   "local_brightness_excess": 0.7270999209031066,
+   "red_minus_blue": 0.37066437415606823
+  },
+  {
+   "image": "syn_02930.png",
+   "luminance": 0.5951833975946008,
+   "saturation": 0.1330275773487903,
+   "local_brightness_excess": 0.5706244742149558,
+   "red_minus_blue": 0.8129552592103484
+  },
+  {
+   "image": "syn_02939.png",
+   "luminance": 0.7824862364173297,
+   "saturation": 0.01584323240798717,
+   "local_brightness_excess": 0.6101105193496793,
+   "red_minus_blue": 0.9265400292449542
+  },
+  {
+   "image": "syn_02940.png",
+   "luminance": 0.7808886024631514,
+   "saturation": 0.34410704266919406,
+   "local_brightness_excess": 0.7446265933441885,
+   "red_minus_blue": 0.5098160385463487
+  },
+  {
+   "image": "syn_02945.png",
+   "luminance": 0.9044366154791925,
+   "saturation": 0.01052260880312181,
+   "local_brightness_excess": 0.8038023457404757,
+   "red_minus_blue": 0.936360819642358
+  },
+  {
+   "image": "syn_02946.png",
+   "luminance": 0.8523264292177463,
+   "saturation": 0.20878371228466366,
+   "local_brightness_excess": 0.6651649064803498,
+   "red_minus_blue": 0.5094551838013751
+  },
+  {
+   "image": "syn_02952.png",
+   "luminance": 0.9464511850523342,
+   "saturation": 0.04501713907862505,
+   "local_brightness_excess": 0.8261080245876896,
+   "red_minus_blue": 0.6484702052347957
+  },
+  {
+   "image": "syn_02956.png",
+   "luminance": 0.5698118987972585,
+   "saturation": 0.026107494566699713,
+   "local_brightness_excess": 0.5280516392919157,
+   "red_minus_blue": 0.928271989889814
+  },
+  {
+   "image": "syn_02958.png",
+   "luminance": 0.854301392420061,
+   "saturation": 0.2764304022292391,
+   "local_brightness_excess": 0.656082619267012,
+   "red_minus_blue": 0.4833270315490658
+  },
+  {
+   "image": "syn_02961.png",
+   "luminance": 0.8301682217846151,
+   "saturation": 0.009761253083218083,
+   "local_brightness_excess": 0.7573813530735548,
+   "red_minus_blue": 0.9765858622543091
+  },
+  {
+   "image": "syn_02964.png",
+   "luminance": 0.958738086794292,
+   "saturation": 0.21463493118909976,
+   "local_brightness_excess": 0.8410377679467018,
+   "red_minus_blue": 0.2999619270514639
+  },
+  {
+   "image": "syn_02967.png",
+   "luminance": 0.6530733645927937,
+   "saturation": 0.16412640987460386,
+   "local_brightness_excess": 0.5881730620503625,
+   "red_minus_blue": 0.8017893285692648
+  },
+  {
+   "image": "syn_02971.png",
+   "luminance": 0.820682358970172,
+   "saturation": 0.14138986801613654,
+   "local_brightness_excess": 0.7003502724468953,
+   "red_minus_blue": 0.6966203273691159
+  },
+  {
+   "image": "syn_02975.png",
+   "luminance": 0.8282676957519103,
+   "saturation": 0.14372931316497034,
+   "local_brightness_excess": 0.6037191089848072,
+   "red_minus_blue": 0.6149719424297504
+  },
+  {
+   "image": "syn_02976.png",
+   "luminance": 0.9591483326028056,
+   "saturation": 0.06056512764107315,
+   "local_brightness_excess": 0.8065267889612724,
+   "red_minus_blue": 0.8581990658919242
+  },
+  {
+   "image": "syn_02977.png",
+   "luminance": 0.9465987742690896,
+   "saturation": 0.11019924447398498,
+   "local_brightness_excess": 0.9026607287345939,
+   "red_minus_blue": 0.5748278451615942
+  },
+  {
+   "image": "syn_02978.png",
+   "luminance": 0.5627125675121855,
+   "saturation": 0.17769413099863446,
+   "local_brightness_excess": 0.5650551701898174,
+   "red_minus_blue": 0.7594195190374632
+  },
+  {
+   "image": "syn_02986.png",
+   "luminance": 0.8375648868870819,
+   "saturation": 0.33238988218380344,
+   "local_brightness_excess": 0.6976222053460652,
+   "red_minus_blue": 0.47878895499704943
+  },
+  {
+   "image": "syn_02991.png",
+   "luminance": 0.7775672938919805,
+   "saturation": 0.4616305932017731,
+   "local_brightness_excess": 0.7157191656982878,
+   "red_minus_blue": 0.4579400158779228
+  },
+  {
+   "image": "syn_02992.png",
+   "luminance": 0.7893394004770136,
+   "saturation": 0.0592935264668952,
+   "local_brightness_excess": 0.6684293127867162,
+   "red_minus_blue": 0.9340582962157412
+  },
+  {
+   "image": "syn_02994.png",
+   "luminance": 0.8718673564748265,
+   "saturation": 0.2621691164278614,
+   "local_brightness_excess": 0.7259082779203065,
+   "red_minus_blue": 0.5198602209452259
+  }
+ ]
+}
